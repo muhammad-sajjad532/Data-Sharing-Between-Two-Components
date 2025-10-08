@@ -1,9 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink, RouterOutlet } from '@angular/router';
+import { ParentComponentMaterialAngu } from './parent-component-material-angu/parent-component-material-angu';
+
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, ParentComponentMaterialAngu, RouterLink],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

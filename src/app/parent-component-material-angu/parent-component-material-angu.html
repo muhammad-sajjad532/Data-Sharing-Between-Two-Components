@@ -1,0 +1,36 @@
+<mat-card class="p-4">
+  <h2>👨‍👩‍👧 Parent Component</h2>
+
+  <mat-form-field appearance="outline" class="w-100">
+    <mat-label>Enter message for child</mat-label>
+    <input matInput [(ngModel)]="parentMessage" />
+  </mat-form-field>
+
+  <br />
+
+  <app-child-component-material-angu [childMessage]="parentMessage"></app-child-component-material-angu>
+</mat-card>
+
+<br>
+<mat-card class="p-4">
+  <h2>👨‍👩‍👧 Parent Component</h2>
+
+  <mat-form-field appearance="outline" class="w-100">
+    <mat-label>Enter message for child</mat-label>
+    <input matInput [(ngModel)]="parentMessage" />
+  </mat-form-field>
+
+  <br />
+
+  <app-child-component-material-angu
+    [childMessage]="parentMessage"
+    (messageEvent)="receiveMessage($event)">
+  </app-child-component-material-angu>
+
+  <br />
+
+  <mat-card color="warn" class="p-3">
+    <strong>Message from Child:</strong> {{ messageFromChild }}
+  </mat-card>
+</mat-card>
+

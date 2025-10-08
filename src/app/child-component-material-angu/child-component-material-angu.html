@@ -1,0 +1,11 @@
+<mat-card>
+  <p><strong>Received from Parent:</strong> {{ childMessage }}</p>
+
+  <mat-form-field appearance="outline" class="w-100 mt-2">
+    <mat-label>Send message to Parent</mat-label>
+    <input matInput [(ngModel)]="messageToParent" />
+  </mat-form-field>
+
+  <button mat-raised-button color="primary" (click)="sendMessage()">Send</button>
+</mat-card>
+
